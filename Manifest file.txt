@@ -1,0 +1,10 @@
+### Requirements
+Django==4.2
+chatterbot==1.0.5
+chatterbot-corpus==1.2.0
+
+### Setup Instructions
+Installing Python and having the latest, stable version in the environment of the system. Building and turning on a virtual world to coordinate project dependency effectively. Setting up Chatter Bot and Django libraries by installing all the necessary packages with the help of the manifest file. Launching the Python source code through the terminal will start the chatbot training and start the conversation.
+
+### Overview
+Creating a terminal-based chatbot by using Python, Django, and Chatter Bot to create a conversational chatbot that imitates human-like conversation by employing machine learning methods. Applying fixed sets of English language corpora to develop the dialog engine to produce meaningful and context-sensitive answers. Processing interactive communication through the command line by constantly taking user input and generating suitable chatbot responses.
